@@ -1,0 +1,42 @@
+:root {
+    --bg:#0b1020; --card:#121832; --text:#e9ecf1;
+    --accent:#7c5cff; --danger:#ff5c7c;
+    --radius:14px;
+  }
+  body {
+    margin:0;
+    font-family:'Cairo','Poppins',sans-serif;
+    background:linear-gradient(135deg,#0b1020,#1c2440);
+    color:var(--text);
+    min-height:100vh; display:flex; justify-content:center; padding:16px;
+  }
+  .app {width:100%; max-width:1100px;}
+  header {display:flex; flex-direction:column; align-items:center; gap:12px; margin-bottom:20px;}
+  h1 {text-align:center;}
+  .filters, .controls {display:flex; flex-wrap:wrap; gap:8px; justify-content:center;}
+  button,select {
+    padding:8px 12px; border:none; border-radius:var(--radius);
+    font-weight:600; cursor:pointer;
+  }
+  button {background:var(--accent); color:#fff;}
+  button:hover {opacity:.85;}
+  .btn-danger {background:var(--danger);}
+  select {background:#222c4d; color:var(--text);}
+  .card {
+    background:rgba(18,24,50,0.9); backdrop-filter:blur(8px);
+    border-radius:var(--radius); padding:16px;
+  }
+  .anime-details {display:flex; flex-wrap:wrap; gap:20px;}
+  .poster-wrap {flex:1 1 250px;}
+  .poster {width:100%; border-radius:var(--radius);}
+  .info {flex:2 1 400px; display:flex; flex-direction:column; gap:10px;}
+  .badge {background:#2c355c; padding:4px 8px; border-radius:999px; font-size:12px;}
+  .score.low .dot {background:var(--danger);}
+  .synopsis {line-height:1.6; font-size:14px;}
+  .genres,.studios {display:flex; flex-wrap:wrap; gap:6px;}
+  .en-title {font-size:14px; opacity:.8;}
+  .actions {display:flex; gap:10px;}
+  .btn {padding:8px 12px; border-radius:var(--radius); background:var(--accent); color:#fff; text-decoration:none;}
+  .btn-secondary {background:#444c77;}
+  .empty {text-align:center; font-size:16px; padding:40px;}
+  

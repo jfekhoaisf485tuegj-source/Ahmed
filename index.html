@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>🎲 اختيار أنمي</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="app">
+    <header>
+      <h1 id="titleApp">🎲 اختيار أنمي</h1>
+      <div class="filters">
+        <select id="yearFilter">
+          <option value="any">⏳ كل السنوات</option>
+          <option value="before2000">⏳ قبل 2000</option>
+          <option value="2000-2010">⏳ 2000 - 2010</option>
+          <option value="2010-2020">⏳ 2010 - 2020</option>
+          <option value="after2020">⏳ بعد 2020</option>
+        </select>
+        <select id="ratingFilter">
+          <option value="any">🔞 كل الفئات</option>
+          <option value="G">👶 كل الأعمار</option>
+          <option value="PG-13">👦 +13</option>
+          <option value="R">🔞 +17</option>
+          <option value="R+">⚠️ +18</option>
+          <option value="Rx">❌ للكبار فقط</option>
+        </select>
+        <select id="genreFilter">
+          <option value="any">🎭 كل الأنواع</option>
+          <option value="Action">⚔️ أكشن</option>
+          <option value="Comedy">😂 كوميدي</option>
+          <option value="Romance">❤️ رومانسي</option>
+          <option value="Fantasy">🌌 فانتازيا</option>
+          <option value="Horror">👻 رعب</option>
+          <option value="Drama">🎭 دراما</option>
+          <option value="Sci-Fi">🚀 خيال علمي</option>
+          <option value="Sports">🏆 رياضة</option>
+          <option value="Music">🎶 موسيقى</option>
+        </select>
+      </div>
+      <div class="controls">
+        <button id="langBtn">🌐 English</button>
+        <button id="pickBtn">🔀 اختر أنمي</button>
+        <button id="clearBtn" class="btn-danger">🧹 مسح</button>
+      </div>
+    </header>
+
+    <section id="result" class="card">
+      <div class="empty" id="emptyState">
+        <span id="msgStart">اضغط "اختر أنمي" للبدء ✨</span>
+      </div>
+
+      <div class="anime-details" id="animeDetails" hidden>
+        <div class="poster-wrap">
+          <img id="poster" class="poster" alt="بوستر الأنمي" />
+        </div>
+        <div class="info">
+          <div class="row">
+            <span class="badge" id="typeBadge">—</span>
+            <span class="badge" id="ratingBadge">—</span>
+            <span class="badge" id="statusBadge">—</span>
+            <span class="badge" id="yearBadge">—</span>
+            <span class="badge score" id="scoreBadge"><span class="dot"></span><span id="scoreText">—</span></span>
+          </div>
+
+          <h2 id="title">—</h2>
+          <div class="en-title" id="enTitle">&nbsp;</div>
+          <p class="synopsis" id="synopsis"></p>
+          <div class="genres" id="genres"></div>
+          <div class="studios" id="studios"></div>
+
+          <div class="actions">
+            <a id="malLink" class="btn btn-secondary" href="#" target="_blank">🔗 صفحة MAL</a>
+            <a id="trailerLink" class="btn" href="#" target="_blank">▶️ التريلر</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
